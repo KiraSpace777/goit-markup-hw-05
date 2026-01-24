@@ -786,7 +786,11 @@ a {
 }
 
 .modal-check {
+  /* transition:
+    background-color 250ms cubic-bezier(0.4, 0, 0.2, 1),
+    fill 250ms cubic-bezier(0.4, 0, 0.2, 1); */
 }
+
 .modal-check:checked + .modal-check-label span {
   background-color: #404bbf;
   border: none;
@@ -798,6 +802,7 @@ a {
   color: #8e8f99;
   display: flex;
   align-items: center;
+  user-select: none;
 }
 
 .modal-check-label a {
@@ -817,13 +822,13 @@ a {
   align-items: center;
   justify-content: center;
   fill: transparent;
-}
 
-.modal-checkbox {
   transition:
     background-color 250ms cubic-bezier(0.4, 0, 0.2, 1),
     fill 250ms cubic-bezier(0.4, 0, 0.2, 1);
 }
+
+/* .modal-checkbox {} */
 
 /* .modal-check-icon {} */
 
