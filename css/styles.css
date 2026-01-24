@@ -442,21 +442,23 @@ a {
   transform: translateY(0%);
 }
 
-/* ------------PAGE FOOTER ----------------------------*/
+/* ------------PAGE FOOTER CONTAINER----------------------------*/
 
 .page-footer {
   background-color: #2e2f42;
   padding: 100px 0;
 }
 
+/* ------------ FOOTER (1) main ----------------------------*/
 .footer-cnt-main {
   display: flex;
   align-items: baseline;
-  gap: 120px;
+  /* gap: 120px; */
 }
 
 .footer-cnt-info {
   display: block;
+  margin-right: 120px;
 }
 
 .footer-logo {
@@ -476,9 +478,10 @@ a {
   max-width: 264px;
 }
 
+/* ------------ FOOTER (2) social ----------------------------*/
 .footer-cnt-social {
   display: block;
-  margin: 0 auto;
+  margin-right: 80px;
 }
 
 .footer-social-text {
@@ -519,8 +522,9 @@ a {
   margin: 8px;
 }
 
+/* ------------ FOOTER (3) subsribe form ----------------------------*/
 .footer-form-container {
-  margin-left: auto;
+  /* margin-left: auto; */
 }
 
 .footer-form-title {
@@ -540,7 +544,12 @@ a {
 /* .footer-form-label {} */
 
 .footer-input {
-  color: #ffffff;
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 2;
+  letter-spacing: 0.04em;
+  color: #fff;
+
   border: 1px solid #ffffff;
   border-radius: 4px;
   width: 264px;
@@ -579,7 +588,7 @@ a {
   margin-left: 16px;
 }
 
-/* ------------MODAL CALL BACK FORM (CBF) -------------*/
+/* --------------  OVERFLOW (Backdrop) MODAL CALL BACK FORM (CBF)  -------------*/
 
 .backdrop {
   position: fixed;
@@ -734,6 +743,9 @@ a {
   padding-right: 16px;
 
   outline: transparent;
+  transition:
+    border 250ms cubic-bezier(0.4, 0, 0.2, 1),
+    fill 250ms cubic-bezier(0.4, 0, 0.2, 1);
 }
 
 /* змінюємо колір рамки форми введення при ФОКУС, + треба було ще класу ".modal-input" задати властивість "outline: transparent;"  */
@@ -752,6 +764,7 @@ a {
   left: 16px;
   top: 50%;
   transform: translateY(-50%);
+  transition: fill 250ms cubic-bezier(0.4, 0, 0.2, 1);
 }
 
 .user-message {
@@ -806,7 +819,11 @@ a {
   fill: transparent;
 }
 
-/* .modal-checkbox {} */
+.modal-checkbox {
+  transition:
+    background-color 250ms cubic-bezier(0.4, 0, 0.2, 1),
+    fill 250ms cubic-bezier(0.4, 0, 0.2, 1);
+}
 
 /* .modal-check-icon {} */
 
